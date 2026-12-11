@@ -1,6 +1,6 @@
-# LAW XX Website
+# LAW XXI Website
 
-This repository hosts the sources for the LAW-XX (20th Linguistic Annotation Workshop) website.
+This repository hosts the sources for the LAW-XXI (21st Linguistic Annotation Workshop) website.
 
 ## Layout
 

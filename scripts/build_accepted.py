@@ -95,9 +95,9 @@ def main() -> None:
     non_archival = [p for p in papers if p.get("archival", True) is False]
 
     lines = [
-        "= LAW XX | Accepted Papers",
-        ":date: 2025-10-26",
-        ":summary: LAW XX | Accepted Papers",
+        "= LAW XXI | Accepted Papers",
+        ":date: 2026-12-09",
+        ":summary: LAW XXI | Accepted Papers",
         "",
         "++++",
         "<h1>Accepted Papers</h1>",

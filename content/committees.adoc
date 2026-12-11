@@ -1,53 +1,18 @@
-= LAW XX | Committees
-:date: 2025-10-26
-:summary: LAW XX | Committees
+= LAW XXI | Committees
+:date: 2026-12-09
+:summary: LAW XXI | Committees
 
 ++++
-<h1>Comittees</h1>
+<h1>Committees</h1>
 ++++
 
 == Program Chairs
-* Yang Janet Liu, _University of Pittsburgh_
-* Luke Gessler, _Indiana University Bloomington_
+* Daniel Dakota, _Leidos and Indiana University Bloomington_
+* Constantine Lignos, _Brandeis University_
 
 == Organizing Committee
 * Amir Zeldes, _Georgetown University_
-* Ines Rehbein, _Mannheim University_
+* Ines Rehbein, _University of Münster_
 
 == Program Committee
-_(alphabetically ordered by first name)_
-
-* Amir Zeldes	(Georgetown University)
-* Andreas Säuberli	(Ludwig-Maximilians-Universität München )
-* Annemarie Friedrich	(University of Augsburg)
-* Antonio Pareja-Lora	(Universidad de Alcalá)
-* Berfin Aktas	(University of Technology Nuremberg)
-* Bonnie Webber	(University of Edinburgh)
-* Daniel Dakota	(Leidos)
-* Daniel G. Swanson	(Indiana University)
-* Debopam Das	(Abo Akademi University)
-* Deniz Zeyrek	(Bogazici University)
-* Ekaterina Lapshinova-Koltunski	(Universität Hildesheim)
-* Hakyung Sung	(Rochester Institute of Technology)
-* Heike Zinsmeister	(Universität Hamburg)
-* Ines Rehbein	(Universität Mannheim)
-* Jakob Prange	(University Medical Center Hamburg-Eppendorf)
-* Jessica Lin	(Google)
-* Jonathan Dunn	(University of Illinois Urbana-Champaign)
-* Karolina Zaczynska	(Universität Potsdam)
-* Lauren Levine	(Georgetown University)
-* Lori Levin	(Carnegie Mellon University)
-* Manfred Stede	(Universität Potsdam)
-* Marie-Catherine de Marneffe	(UCLouvain)
-* Markus Egg	(Humboldt-Universität zu Berlin)
-* Michael Wiegand	(Universität Vienna)
-* Pablo Picasso Feliciano de Faria	(Universidade Estadual de Campinas)
-* Pingjun Hong	(Universität Vienna)
-* Ryan Soh-Eun Shim	(Ludwig-Maximilians-Universität München )
-* Sadia Ashraf	(Indiana University)
-* Sandra Kübler	(Indiana University)
-* Sebastian Loftus	(Université catholique de Louvain)
-* Sebastian Reimann	(Ruhr-Universität Bochum)
-* Siyao Peng	(Ludwig-Maximilians-Universität München )
-* Snigdha Khanna	(Indiana University)
-* William Sheffield	(The University of Texas at Austin)
+To be announced.

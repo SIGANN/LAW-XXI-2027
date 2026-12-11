@@ -1,4 +1,4 @@
-/* LAW XIX-inspired styling for LAW XX */
+/* LAW XIX-inspired styling for LAW XXI */
 :root {
   --crimson-dark: #6d0019;
   --crimson-mid: #9e1b32;
@@ -103,6 +103,7 @@ table, th, td, img {
 
 /* Content */
 #contents {
+  width: 100%;
   max-width: 900px;
   margin: 0 auto;
   padding: 36px 24px 70px;

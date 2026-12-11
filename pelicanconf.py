@@ -4,13 +4,13 @@ from pathlib import Path
 CURRENT_YEAR = datetime.datetime.now().year
 
 AUTHOR = 'SIGANN'
-SITENAME = 'LAW XX: The 20th Linguistic Annotation Workshop'
+SITENAME = 'LAW XXI: The 21st Linguistic Annotation Workshop'
 SITEURL = ''  # TODO: update once the final GitHub Pages URL is known
 
-WORKSHOP_TITLE = 'The 20th Linguistic Annotation Workshop'
-WORKSHOP_TAGLINE = 'Co-located with ACL 2026 in San Diego'
+WORKSHOP_TITLE = 'The 21st Linguistic Annotation Workshop'
+WORKSHOP_TAGLINE = 'Co-located with ACL 2027 in Kyoto, Japan'
 WORKSHOP_LOGO = 'static/images/logo.svg'
-WORKSHOP_CONTACT = 'law2026workshop@googlegroups.com'
+WORKSHOP_CONTACT = 'law2027workshop@googlegroups.com'
 
 PATH = 'content'
 TIMEZONE = 'UTC'

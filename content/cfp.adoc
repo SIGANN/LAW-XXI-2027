@@ -1,41 +1,35 @@
-= LAW XX | Call for Papers
-:date: 2025-10-26
-:summary: LAW XX | Call for Papers
+= LAW XXI | Call for Papers
+:date: 2026-12-09
+:summary: LAW XXI | Call for Papers
 
 ++++
-<h1>Call for Papers: The 20th Linguistic Annotation Workshop (LAW-XX)</h1>
+<h1>Call for Papers: The 21st Linguistic Annotation Workshop (LAW-XXI)</h1>
 ++++
 
 Linguistic annotation of natural language corpora is the backbone of supervised methods in both statistical and neural natural language processing.
 Annotated corpora are also a major supporting source of information for unsupervised methods, multitask learning, and evaluation of both NLP tools and theories about language within and outside of linguistics.
-LAW-XX will provide a forum for presentation and discussion of innovative research on all aspects of linguistic annotation, including creation/evaluation of annotation schemes, methods for automatic and manual annotation, use and evaluation of annotation software and frameworks, representation of linguistic data and annotations, semi-supervised “human in the loop” methods of annotation, crowd-sourcing approaches, and more.
-LAW-XX will also provide a forum for annotation researchers to work towards standardization, best practices, and interoperability of annotation information and software.
+LAW-XXI will provide a forum for presentation and discussion of innovative research on all aspects of linguistic annotation, including creation/evaluation of annotation schemes, methods for automatic and manual annotation, use and evaluation of annotation software and frameworks, representation of linguistic data and annotations, semi-supervised “human in the loop” methods of annotation, crowd-sourcing approaches, and more.
+LAW-XXI will also provide a forum for annotation researchers to work towards standardization, best practices, and interoperability of annotation information and software.
 
 
-== Special Theme: Errors in Annotation
+== Special Theme: Generative AI and Annotation
 
-The special theme of LAW XX is **Errors in Annotation**.
-In addition to LAW’s general topics, we specifically invite submissions on the matter of addressing annotations which are in some sense objectively incorrect in their substance or omissions (c.f. Klie et al., CL 2023)—distinct from annotator disagreement (Weber-Genzel et al., ACL 2024)—and the role of error analysis in improving data quality for both human-annotated and LLM-generated datasets. As data quality becomes increasingly important (human-annotated or LLM-generated), it is essential to develop techniques or tools to quantify data quality (Swayamdipta et al., EMNLP 2020). 
-
-Potential topics covered include but are not limited to:
-
-* Annotation error detection
-* Annotation error correction
-* Error type classification
-* Error detection and correction in crowd-sourced annotations
-* Errors in LLM-generated annotations
+The special theme of LAW XXI is **Generative AI and Annotation**.
+We specifically solicit submissions on the topic of how generative AI can, should, and should not be integrated into the annotation process.
+We welcome work related to AI-assisted human-in-the-loop annotation, agentic AI annotation, AI-led correction and adjudication, and any work that explores how the rise of generative AI methods affects the practice of annotation.
 
 == Important Dates
 
 All submission deadlines are 11:59 p.m. UTC-12:00 ("anywhere on Earth").
 
-* *Submission deadline*: +++<del>+++March 19, 2026+++</del>+++
-* *Pre-reviewed ARR commitment deadline*: +++<del>+++March 24, 2026+++</del>+++
-* *Notification of acceptance*: +++<del>+++April 28, 2026+++</del>+++
-* *Camera-ready papers due*: +++<del>+++May 12, 2026+++</del>+++
-* *Workshop Date*: July 3, 2026
+* *Submission deadline*: TBA
+* *Pre-reviewed ARR commitment deadline*: TBA
+* *Notification of acceptance*: TBA
+* *Camera-ready papers due*: TBA
+* *Workshop Date*: August 18 or 19, 2027 (to be confirmed)
 
-LAW XX will be hybrid, allowing both in-person and virtual presentations.
+
+LAW XXI will be co-located with https://2027.aclweb.org/[ACL 2027] in Kyoto, Japan, and will be hybrid, allowing both in-person and virtual presentations.
 
 
 == Submission
@@ -62,9 +56,9 @@ We welcome submissions of long and short papers, posters, and demonstrations rel
 ** Annotation software and frameworks
 ** Development, evaluation and/or innovative use of annotation software frameworks
 
-**Direct submission link**: https://openreview.net/group?id=aclweb.org/ACL/2026/Workshop/LAW
+**Direct submission link**: TBA
 
-**Pre-reviewed ARR commitment link**: https://openreview.net/group?id=aclweb.org/ACL/2026/Workshop/LAW_ARR_Commitment
+**Pre-reviewed ARR commitment link**: TBA
 
 Note on OpenReview's moderation policy for ***newly created profiles***:
 
@@ -97,7 +91,7 @@ Reviewing of papers will be double-blind.
 Therefore, the paper must not include the authors' names and affiliations or self-references that reveal the authors’ identity--e.g., "We previously showed (Chen et al., 2024) ..." should be replaced with citations such as "Chen et al. (2024) previously showed ...".
 Papers that do not conform to these requirements will be rejected without review.
 
-Authors of papers that have been or will be submitted to other meetings or publications must provide this information to the workshop program chairs (law2026workshop@googlegroups.com). Authors of accepted papers must notify the program chairs within 10 days of acceptance if the paper is withdrawn for any reason.
+Authors of papers that have been or will be submitted to other meetings or publications must provide this information to the workshop program chairs (law2027workshop@googlegroups.com). Authors of accepted papers must notify the program chairs within 10 days of acceptance if the paper is withdrawn for any reason.
 
 Following https://www.aclweb.org/portal/content/report-acl-committee-anonymity-policy[the ACL and ARR policies], there is no anonymity period requirement.
 
@@ -107,6 +101,6 @@ For the final version of your paper, make sure that you remove the "review" opti
 
 Final versions of accepted papers will be given one additional page of content (up to 9 pages for long papers, up to 5 pages for short papers) to address the reviewers' comments.
 
-Please make sure to upload your final paper by **May 12, 2026**. Submissions uploaded after that date will not be included in the proceedings.
+Please make sure to upload your final paper by the camera-ready deadline (to be announced). Submissions uploaded after that date will not be included in the proceedings.
 
-If you have any questions, please feel free to contact the program chairs at law2026workshop@googlegroups.com.
+If you have any questions, please feel free to contact the program chairs at law2027workshop@googlegroups.com.
